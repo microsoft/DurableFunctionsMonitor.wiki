@@ -1,4 +1,5 @@
 **Durable Functions Monitor** is itself an [Azure Function](https://docs.microsoft.com/en-us/azure/azure-functions/functions-overview), so you can run it in same ways as a typical Azure Function can be run.
+Client-side HTML statics are self-hosted, so no need to host them host them anywhere separately.
 
 ## 1. Deply to Azure
 
