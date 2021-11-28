@@ -7,7 +7,7 @@
 * ["Standalone" mode](https://github.com/microsoft/DurableFunctionsMonitor/tree/main/durablefunctionsmonitor.dotnetbackend#durablefunctionsmonitordotnetbackend), aka run as a service either in Azure or outside Azure (Kubernetes clusters, local devboxes etc.).
 * ["Injected" mode](https://github.com/microsoft/DurableFunctionsMonitor/blob/main/durablefunctionsmonitor.dotnetbackend/NUGET_README.md), aka installed [as a Nuget package](https://www.nuget.org/profiles/durablefunctionsmonitor) into **your** Azure Functions project (.Net only). 
 
-***
+## Features
 
 Functionality provided in all modes is roughly the same:
 
