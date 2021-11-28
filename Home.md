@@ -31,7 +31,7 @@ Functionality provided in all modes is roughly the same.
 
 ### 1.5. ... Or in form of an interactive (clickable) [Functions Graph](https://github.com/scale-tone/az-func-as-a-graph)
 
-<img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/orchestrations-graph.png" height="200px"/>
+<img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/orchestrations-graph.png" height="250px"/>
 
 
 
