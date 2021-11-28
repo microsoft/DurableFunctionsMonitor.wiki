@@ -41,9 +41,6 @@ Functionality provided in all modes is roughly the same.
 <img width="300px" src="https://user-images.githubusercontent.com/5447190/130657962-c1c32575-c82c-4e29-ad88-3951eb821fe8.png"/>
 <img width="500px" src="https://user-images.githubusercontent.com/5447190/130658737-e51e259d-e7ec-43a2-902b-79907936fb82.png"/>
 
-
-<img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/goto-instance.png" height="200px"/>
-
 ### 1.7. Quickly navigate to an instance by its id
 
 <img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/goto-instance.png" height="200px"/>
