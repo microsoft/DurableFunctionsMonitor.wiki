@@ -4,7 +4,7 @@
 
 **DfMon** comes in several forms:
 * [As a VsCode extension](https://marketplace.visualstudio.com/items?itemName=DurableFunctionsMonitor.durablefunctionsmonitor). Easiest to run and provides richest set of features. Also works in [GitHub Codespaces](https://github.com/features/codespaces).
-* ["Standalone" mode](https://github.com/microsoft/DurableFunctionsMonitor/tree/main/durablefunctionsmonitor.dotnetbackend#durablefunctionsmonitordotnetbackend), aka run as a service either in Azure or outside Azure (Kubernetes clusters, local devboxes etc.).
+* ["Standalone" mode](How-to-run-DfMon-in-Standalone-mode), aka run as a service either in Azure or outside Azure (Kubernetes clusters, local devboxes etc.).
 * ["Injected" mode](https://github.com/microsoft/DurableFunctionsMonitor/blob/main/durablefunctionsmonitor.dotnetbackend/NUGET_README.md), aka installed [as a Nuget package](https://www.nuget.org/profiles/durablefunctionsmonitor) into **your** Azure Functions project (.Net only). **IMPORTANT**: in this mode DfMon's HTTP endpoint **will be exposed by your Functions instance**, so make sure it is [configured and protected properly](https://github.com/microsoft/DurableFunctionsMonitor/blob/main/durablefunctionsmonitor.dotnetbackend/NUGET_README.md#how-to-use).
 
 ***
