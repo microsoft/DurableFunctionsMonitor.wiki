@@ -33,6 +33,10 @@ Functionality provided in all modes is roughly the same.
 
 <img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/orchestrations-graph.png" height="250px"/>
 
+### 1.6. Quickly navigate to an instance by its id
+
+<img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/goto-instance.png" height="200px"/>
+
 
 
 ## 2. Observe and manage individual orchestration/entity instances
