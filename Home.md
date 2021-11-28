@@ -5,6 +5,8 @@
 * "Standalone" mode, aka run as a service either in Azure or outside Azure (Kubernetes clusters, local devboxes etc.).
 * "Injected" mode, aka installed [as a Nuget package](https://www.nuget.org/profiles/durablefunctionsmonitor) into **your** Azure Functions project (.Net only). 
 
+***
+
 Functionality provided in all modes is roughly the same:
 
 ## 1. List, filter and search for your orchestration/entity instances
