@@ -46,6 +46,9 @@ Functionality provided in all modes is roughly the same.
 
 <img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/orchestration-details.png" height="500px"/>
 
+
+***
+
 ## 3. Perform storage maintenance
 
 ### 3.1. Purge instances
