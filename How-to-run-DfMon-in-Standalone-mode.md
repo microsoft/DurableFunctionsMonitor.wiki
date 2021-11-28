@@ -19,7 +19,7 @@ NOTE: the instance will be deployed to the selected Resource Group's location. T
 
    The home page will show you the list of existing Task Hubs to choose from. WARNING: by default, *all* Task Hubs in the underlying Storage account are accessible. To restrict the list of allowed Task Hubs specify an extra **DFM_HUB_NAME** environment variable with a comma-separated list of Task Hub names.
 
-## 3. Deploy to your Kubernetes cluster:
+## 3. Deploy to your Kubernetes cluster
 
 ```
 kubectl create secret generic dfm-secret \
