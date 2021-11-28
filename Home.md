@@ -50,7 +50,21 @@ Functionality provided in all modes is roughly the same.
 
 ## 2. Observe and manage individual orchestration/entity instances
 
-<img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/orchestration-details.png" height="500px"/>
+### 2.1. View instance details, list and filter its execution history
+
+<img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/orchestration-details2.png" width="600px"/>
+
+### 2.2. ... Or view its sequence diagram
+
+<img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/orchestration-sequence.png" width="500px"/>
+
+### 2.3. ... Or view its Gantt chart
+
+<img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/orchestration-gantt.png" width="500px"/>
+
+### 2.4. ... Or view its interactive (clickable) [Functions Graph](https://github.com/scale-tone/az-func-as-a-graph)
+
+<img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/orchestration-graph.png" width="500px"/>
 
 
 ***
