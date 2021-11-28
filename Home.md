@@ -52,7 +52,7 @@ Functionality provided in all modes is roughly the same.
 
 ### 2.1. View instance details, list and filter its execution history
 
-<img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/orchestration-details2.png" width="700px"/>
+<img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/orchestration-details2.png" width="800px"/>
 
 ### 2.2. ... Or view its sequence diagram
 
