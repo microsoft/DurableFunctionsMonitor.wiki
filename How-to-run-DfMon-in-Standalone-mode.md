@@ -35,3 +35,6 @@ kubectl apply -f https://raw.githubusercontent.com/microsoft/DurableFunctionsMon
    
    WARNING: by default, *all* Task Hubs in the underlying Storage account are accessible. To restrict the list of allowed Task Hubs specify an extra **DFM_HUB_NAME** secret value with a comma-separated list of Task Hub names. 
 
+***
+
+You can find the detailed list of supported configuration settings here: [Config Settings Reference](Config-Settings-Reference).
