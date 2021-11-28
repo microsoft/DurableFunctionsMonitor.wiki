@@ -35,7 +35,16 @@ Functionality provided in all modes is roughly the same.
 
 <img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/orchestrations-graph.png" height="250px"/>
 
-### 1.6. Quickly navigate to an instance by its id
+### 1.6. Start new orchestration instances
+
+<img width="300px" src="https://user-images.githubusercontent.com/5447190/131139060-eb06ef4d-2cc2-48ff-932c-c227f28f1f36.png"/>
+<img width="300px" src="https://user-images.githubusercontent.com/5447190/130657962-c1c32575-c82c-4e29-ad88-3951eb821fe8.png"/>
+<img width="500px" src="https://user-images.githubusercontent.com/5447190/130658737-e51e259d-e7ec-43a2-902b-79907936fb82.png"/>
+
+
+<img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/goto-instance.png" height="200px"/>
+
+### 1.7. Quickly navigate to an instance by its id
 
 <img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/goto-instance.png" height="200px"/>
 
