@@ -62,13 +62,13 @@ Functionality provided in all modes is roughly the same.
 
 ### 3.1. Purge instances
 
-<img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/purge-history-menu.png" height="300px"/>
-<img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/purge-history-dialog.png" height="300px"/>
+<img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/purge-history-menu.png" height="250px"/>
+<img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/purge-history-dialog.png" height="250px"/>
 
 ### 3.2. Cleanup deleted durable entities
 
-<img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/clean-entity-storage-menu.png" height="300px"/>
-<img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/clean-entity-storage-dialog.png" height="300px"/>
+<img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/clean-entity-storage-menu.png" height="250px"/>
+<img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/clean-entity-storage-dialog.png" height="250px"/>
 
 ### 3.3. (Only in VsCode ext) Delete Task Hubs
 
