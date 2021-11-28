@@ -7,6 +7,8 @@
 * ["Standalone" mode](https://github.com/microsoft/DurableFunctionsMonitor/tree/main/durablefunctionsmonitor.dotnetbackend#durablefunctionsmonitordotnetbackend), aka run as a service either in Azure or outside Azure (Kubernetes clusters, local devboxes etc.).
 * ["Injected" mode](https://github.com/microsoft/DurableFunctionsMonitor/blob/main/durablefunctionsmonitor.dotnetbackend/NUGET_README.md), aka installed [as a Nuget package](https://www.nuget.org/profiles/durablefunctionsmonitor) into **your** Azure Functions project (.Net only). 
 
+***
+
 ## Features
 
 Functionality provided in all modes is roughly the same.
@@ -38,6 +40,7 @@ Functionality provided in all modes is roughly the same.
 <img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/goto-instance.png" height="200px"/>
 
 
+***
 
 ## 2. Observe and manage individual orchestration/entity instances
 
