@@ -13,25 +13,27 @@ Functionality provided in all modes is roughly the same.
 
 ## 1. List, filter and search for your orchestration/entity instances
 
-1.1. Filter by date/time range, instance type/status and/or by column values
+### 1.1. Filter by date/time range, instance type/status and/or by column values
 
-<img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/orchestrations2.png" height="400px"/>
+<img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/orchestrations2.png" height="300px"/>
 
-1.2. View results in form of a sortable list with infinite scrolling
+### 1.2. View results in form of a sortable list with infinite scrolling
 
 <img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/orchestrations-list.png" height="300px"/>
 
-1.2. ... Or in form of a time histogram
+### 1.3. ... Or in form of a time histogram
 
 <img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/orchestrations-histogram.png" height="300px"/>
 
-1.3. ... Or in form of a Gantt chart
+### 1.4. ... Or in form of a Gantt chart
 
-<img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/orchestrations-gantt.png" height="300px"/>
+<img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/orchestrations-gantt.png" height="200px"/>
 
-1.4. ... Or in form of an interactive (clickable) [Functions Graph](https://github.com/scale-tone/az-func-as-a-graph)
+### 1.5. ... Or in form of an interactive (clickable) [Functions Graph](https://github.com/scale-tone/az-func-as-a-graph)
 
-<img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/orchestrations-graph.png" height="300px"/>
+<img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/orchestrations-graph.png" height="200px"/>
+
+
 
 ## 2. Observe and manage individual orchestration/entity instances
 
