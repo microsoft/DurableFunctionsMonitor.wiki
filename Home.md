@@ -60,12 +60,15 @@ Functionality provided in all modes is roughly the same.
 
 ### 2.3. ... Or view its Gantt chart
 
-<img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/orchestration-gantt.png" width="600px"/>
+<img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/orchestration-gantt.png" width="700px"/>
 
 ### 2.4. ... Or view its interactive (clickable) [Functions Graph](https://github.com/scale-tone/az-func-as-a-graph)
 
-<img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/orchestration-graph.png" width="600px"/>
+<img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/orchestration-graph.png" width="700px"/>
 
+### 2.5. Restart, Purge, Rewind, Terminate, Raise Events, Set Custom Status
+
+<img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/orchestration-raise-event2.png" width="700px"/>
 
 ***
 
