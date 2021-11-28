@@ -1,9 +1,9 @@
 **Durable Functions Monitor** aka **DfMon** is a user interface for [Azure Durable Functions](https://docs.microsoft.com/en-us/azure/azure-functions/durable/durable-functions-overview). It provides extensive observability, plus lets you debug and manage your orchestrations and entities. Both default and [alternative](https://docs.microsoft.com/en-us/azure/azure-functions/durable/durable-functions-storage-providers) storage providers are supported (support for [Netherite](https://docs.microsoft.com/en-us/azure/azure-functions/durable/durable-functions-storage-providers#netherite) is limited so far).
 
 **DfMon** comes in several forms:
-* As a VsCode extension. Easiest to run and provides richest set of features. Also works in GitHub Codespaces. [Quick link to VsCode marketplace](https://marketplace.visualstudio.com/items?itemName=DurableFunctionsMonitor.durablefunctionsmonitor).
-* "Standalone" mode, aka run as a service either in Azure or outside Azure (Kubernetes clusters, local devboxes etc.).
-* "Injected" mode, aka installed [as a Nuget package](https://www.nuget.org/profiles/durablefunctionsmonitor) into **your** Azure Functions project (.Net only). 
+* [As a VsCode extension](https://marketplace.visualstudio.com/items?itemName=DurableFunctionsMonitor.durablefunctionsmonitor). Easiest to run and provides richest set of features. Also works in GitHub Codespaces.
+* ["Standalone" mode](https://github.com/microsoft/DurableFunctionsMonitor/tree/main/durablefunctionsmonitor.dotnetbackend#durablefunctionsmonitordotnetbackend), aka run as a service either in Azure or outside Azure (Kubernetes clusters, local devboxes etc.).
+* ["Injected" mode](https://github.com/microsoft/DurableFunctionsMonitor/blob/main/durablefunctionsmonitor.dotnetbackend/NUGET_README.md), aka installed [as a Nuget package](https://www.nuget.org/profiles/durablefunctionsmonitor) into **your** Azure Functions project (.Net only). 
 
 ***
 
