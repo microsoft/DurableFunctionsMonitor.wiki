@@ -11,7 +11,7 @@ Functionality provided in all modes is roughly the same:
 
 ## 1. List, filter and search for your orchestration/entity instances
 
-<img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/orchestrations.png" height="400px"/>
+<img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/orchestrations2.png" height="400px"/>
 
 ## 2. Observe and manage individual orchestration/entity instances
 
