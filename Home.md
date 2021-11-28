@@ -21,7 +21,7 @@ Functionality provided in all modes is roughly the same.
 
 ### 1.2. View results in form of a sortable list with infinite scrolling
 
-<img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/orchestrations-list.png" height="300px"/>
+<img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/orchestrations-list.png" width="700px"/>
 
 ### 1.3. ... Or in form of a time histogram
 
