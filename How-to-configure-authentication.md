@@ -20,7 +20,7 @@
 
    [![Deploy to Azure](https://aka.ms/deploytoazurebutton)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2Fmicrosoft%2FDurableFunctionsMonitor%2Fmain%2Fdurablefunctionsmonitor.dotnetbackend%2Farm-template.json)
 
-   button and set **Aad App Client Id** setting to this newly created app registration's **Client Id**.
+   button and set **Aad App Client Id** setting to this newly created app registration's **Client Id**:
 
    <img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/deploy-template-to-azure.png" width="700px"/>
 
