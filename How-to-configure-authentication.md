@@ -44,9 +44,9 @@
 
 4. Deploy **DfMon** with [whatever method you prefer](How-to-run-DfMon-in-Standalone-mode) and set the following config settings:
 
-   `WEBSITE_AUTH_CLIENT_ID` to the newly created app registration's **Client Id**;
+   * `WEBSITE_AUTH_CLIENT_ID` to the newly created app registration's **Client Id**;
 
-   `WEBSITE_AUTH_OPENID_ISSUER` to `https://login.microsoftonline.com/<my-azure-tenant-id>/v2.0`.
+   * `WEBSITE_AUTH_OPENID_ISSUER` to `https://login.microsoftonline.com/<my-azure-tenant-id>/v2.0`.
 
 
 5. Restrict the list of allowed users by configuring either `DFM_ALLOWED_USER_NAMES` or `DFM_ALLOWED_APP_ROLES` config settings. See more details on these settings in [Config Settings Reference](Config-Settings-Reference).
