@@ -6,6 +6,8 @@
 
 1. Go to **Azure Portal->Azure Active Directory->App Registrations** and press **New registration**:
 
+   <img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/aad-new-app-registration.png" width="400px"/>
+
 2. Give your app registration a name and put `https://<my-dfm-function-app-name>.azurewebsites.net/.auth/login/aad/callback` as the **Redirect URI**:
 
 3. Go to **Authentication** tab and make sure **ID tokens** are enabled:
@@ -14,7 +16,7 @@
 
    [![Deploy to Azure](https://aka.ms/deploytoazurebutton)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2Fmicrosoft%2FDurableFunctionsMonitor%2Fmain%2Fdurablefunctionsmonitor.dotnetbackend%2Farm-template.json)
 
-   button and set **Aad App Client Id** to this newly created app registration's **Client Id**.
+   button and set **Aad App Client Id** setting to this newly created app registration's **Client Id**.
 
 5. Restrict the list of allowed users by configuring either `DFM_ALLOWED_USER_NAMES` or `DFM_ALLOWED_APP_ROLES` config settings. See more details on these settings in [Config Settings Reference](Config-Settings-Reference).
 
