@@ -30,4 +30,23 @@
 
 ## Configuring DfMon for client-directed login flow
 
-xxxxxxxxxxx
+1. Go to **Azure Portal->Azure Active Directory->App Registrations** and press **New registration**:
+
+   <img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/aad-new-app-registration.png" width="500px"/>
+
+2. Give your app registration a name and put `https://<my-dfm-endpoint-url>` as the **Redirect URI**:
+
+   <img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/aad-new-app-registration-4.png" width="700px"/>
+
+3. Go to **Authentication** tab and make sure **ID tokens** are enabled:
+
+   <img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/aad-new-app-registration-3.png" width="700px"/>
+
+4. Deploy **DfMon** with [whatever method you prefer](How-to-run-DfMon-in-Standalone-mode) and set the following config settings:
+
+   `WEBSITE_AUTH_CLIENT_ID` to the newly created app registration's **Client Id**;
+
+   `WEBSITE_AUTH_OPENID_ISSUER` to `https://login.microsoftonline.com/<my-azure-tenant-id>/v2.0`.
+
+
+5. Restrict the list of allowed users by configuring either `DFM_ALLOWED_USER_NAMES` or `DFM_ALLOWED_APP_ROLES` config settings. See more details on these settings in [Config Settings Reference](Config-Settings-Reference).
