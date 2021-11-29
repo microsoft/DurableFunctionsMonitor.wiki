@@ -6,11 +6,15 @@
 
 1. Go to **Azure Portal->Azure Active Directory->App Registrations** and press **New registration**:
 
-   <img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/aad-new-app-registration.png" width="400px"/>
+   <img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/aad-new-app-registration.png" width="500px"/>
 
 2. Give your app registration a name and put `https://<my-dfm-function-app-name>.azurewebsites.net/.auth/login/aad/callback` as the **Redirect URI**:
 
+   <img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/aad-new-app-registration-2.png" width="700px"/>
+
 3. Go to **Authentication** tab and make sure **ID tokens** are enabled:
+
+   <img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/aad-new-app-registration-3.png" width="700px"/>
 
 4. Deploy **DfMon** with 
 
