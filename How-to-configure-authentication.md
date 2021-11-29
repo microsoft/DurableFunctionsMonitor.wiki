@@ -22,7 +22,11 @@
 
    button and set **Aad App Client Id** setting to this newly created app registration's **Client Id**.
 
+   <img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/deploy-template-to-azure.png" width="700px"/>
+
 5. Restrict the list of allowed users by configuring either `DFM_ALLOWED_USER_NAMES` or `DFM_ALLOWED_APP_ROLES` config settings. See more details on these settings in [Config Settings Reference](Config-Settings-Reference).
+
+***
 
 ## Configuring DfMon for client-directed login flow
 
