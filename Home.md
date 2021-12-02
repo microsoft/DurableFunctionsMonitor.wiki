@@ -68,7 +68,7 @@ Functionality provided in all modes is roughly the same.
 
 <img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/orchestration-graph.png" width="700px"/>
 
-      Here is [how to generate and use these Function Graphs](How-to-generate-and-use-Function-Graphs).
+   Here is [how to generate and use these Function Graphs](How-to-generate-and-use-Function-Graphs).
 
 ### 2.5. Restart, Purge, Rewind, Terminate, Raise Events, Set Custom Status
 
