@@ -35,6 +35,8 @@ Functionality provided in all modes is roughly the same.
 
 <img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/orchestrations-graph.png" height="250px"/>
 
+   Here is [how to generate and use these Function Graphs](How-to-generate-and-use-Function-Graphs).
+
 ### 1.6. Start new orchestration instances
 
 <img width="300px" src="https://user-images.githubusercontent.com/5447190/131139060-eb06ef4d-2cc2-48ff-932c-c227f28f1f36.png"/>
