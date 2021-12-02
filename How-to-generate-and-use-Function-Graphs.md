@@ -14,7 +14,7 @@ When running in [standalone](https://github.com/microsoft/DurableFunctionsMonito
 3. Restart **DfMon** instance.
 4. Observe the newly appeared **Functions Graph** tab.
 
-Alternatively you can generate this Functions Map JSON file with **DfMon as VsCode extension. Use the `Visualize Functions as a Graph` command and press 'SAVE AS JSON' button:
+Alternatively you can generate this Functions Map JSON file with **DfMon** as [VsCode Extension](https://marketplace.visualstudio.com/items?itemName=DurableFunctionsMonitor.durablefunctionsmonitor). Use the `Visualize Functions as a Graph` command and press 'SAVE AS JSON' button:
 
 <img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/generate-function-graph-json.png" width="500px"/>
 
