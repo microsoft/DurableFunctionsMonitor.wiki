@@ -1,4 +1,4 @@
-**DfMon** is equipped with [az-func-as-a-graph](https://github.com/scale-tone/az-func-as-a-graph) tool, which can visualize your Durable Functions (or any Azure Functions) in form of an interactive (clickable) graph like this one:
+**DfMon** is equipped with [az-func-as-a-graph](https://github.com/scale-tone/az-func-as-a-graph) tool, which visualizes your Durable Functions (or any Azure Functions) in form of an interactive (clickable) graph like this one:
 
 <img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/function-graph.png" width="700px"/>
 
