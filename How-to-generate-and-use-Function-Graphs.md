@@ -18,4 +18,4 @@ Alternatively you can generate this Functions Map JSON file with **DfMon** as [V
 
 <img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/generate-function-graph-json.png" width="500px"/>
 
-Then upload it to the Storage folder, as described above.
+Then upload the resulting file to the Storage folder, as described above.
