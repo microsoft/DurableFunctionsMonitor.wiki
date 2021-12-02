@@ -2,6 +2,8 @@
 
 <img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/function-graph.png" width="700px"/>
 
+***
+
 When running **DfMon** as [VsCode Extension](https://marketplace.visualstudio.com/items?itemName=DurableFunctionsMonitor.durablefunctionsmonitor), the **Functions Graph** tab should appear automatically, once you have the relevant Functions project opened. Alternatively use the `Visualize Functions as a Graph` command:
 
 <img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/visualize-functions-as-a-graph.png" width="400px"/>
@@ -11,3 +13,9 @@ When running in [standalone](https://github.com/microsoft/DurableFunctionsMonito
 2. Upload this generated JSON file to `function-maps` virtual folder inside `durable-functions-monitor` BLOB container in the underlying Storage Account (the full path should look like `/durable-functions-monitor/function-maps/dfm-func-map.<my-task-hub-name>.json`).
 3. Restart **DfMon** instance.
 4. Observe the newly appeared **Functions Graph** tab.
+
+Alternatively you can generate this Functions Map JSON file with **DfMon as VsCode extension. Use the `Visualize Functions as a Graph` command and press 'SAVE AS JSON' button:
+
+<img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/generate-function-graph-json.png" width="500px"/>
+
+Then upload it to the Storage folder, as described above.
