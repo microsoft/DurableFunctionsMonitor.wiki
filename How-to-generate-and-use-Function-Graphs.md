@@ -23,3 +23,21 @@ Alternatively you can generate this Functions Map JSON file with **DfMon** as [V
 <img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/generate-function-graph-json.png" width="500px"/>
 
 Then upload the resulting file to `function-maps` Storage folder, as described above.
+
+***
+
+When running **DfMon** in [Injected mode](https://github.com/microsoft/DurableFunctionsMonitor/blob/main/durablefunctionsmonitor.dotnetbackend/NUGET_README.md) you can also deploy `dfm-func-map.json` file(s) along with your Function App (instead of putting them into Storage). 
+1. Add a `my-dfm-templates` folder to your Functions project, adjacent to your `host.json` file. The folder's name could be anything.
+2. Make sure this folder and its subfolders are copied to publishing output. This is typically done by adding the following to your `.CSPROJ` file:
+```
+  <ItemGroup>
+    <Content Include="my-dfm-templates\**">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+```
+3. Place your `dfm-func-map.json` file(s) into `my-dfm-templates/function-maps` folder.
+4. Set the `DfmSettings.CustomTemplatesFolderName` property to `my-dfm-templates` during [DfMon's endpoint initialization](https://github.com/microsoft/DurableFunctionsMonitor/blob/main/durablefunctionsmonitor.dotnetbackend/NUGET_README.md#how-to-use):
+```
+DfmEndpoint.Setup(new DfmSettings {CustomTemplatesFolderName = "my-dfm-templates"});
+```
