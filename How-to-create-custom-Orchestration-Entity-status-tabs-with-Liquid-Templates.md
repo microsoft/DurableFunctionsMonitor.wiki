@@ -1,7 +1,7 @@
  1. Create a [Liquid](https://shopify.github.io/liquid/) template file and name it like `[My Custom Tab Name].[orchestration-or-entity-name].liquid` or just `[My Custom Tab Name].liquid` (this one will be applied to any kind of entity).
   2. In the same Storage Account (the account where your Durable Functions run in) create a Blob container called `durable-functions-monitor`.
   3. Put your template file into a `tab-templates` virtual folder in that container (the full path should look like `/durable-functions-monitor/tab-templates/[My Custom Tab Name].[orchestration-or-entity-name].liquid`).
-  4. Restart Durable Functions Monitor.
+  4. Restart **DfMon**.
   5. Observe the newly appeared `My Custom Tab Name` tab on the Orchestration/Entity Details page:
   
   <img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/custom-liquid-tab.png" width="390">
