@@ -21,4 +21,4 @@
    
    NOTE1: [this .Net object](https://docs.microsoft.com/en-us/dotnet/api/microsoft.azure.webjobs.extensions.durabletask.durableorchestrationstatus?view=azure-dotnet) is passed to your templates as a parameter. Mind the property names and their casing.
    
-   NOTE2: default [Content Security Policies](https://en.wikipedia.org/wiki/Content_Security_Policy) will prohibit any JavaScript in your template. But you can customize those policies, by putting your custom values into a `custom-meta-tag.htm` file and placing that file into the same `durable-functions-monitor` Blob container.
+   NOTE2: default [Content Security Policies](https://en.wikipedia.org/wiki/Content_Security_Policy) will prohibit any JavaScript in your template. But you can customize those policies, by putting your custom values directly into a `custom-meta-tag.htm` file and placing that file into the same `durable-functions-monitor` Blob container.
