@@ -4,7 +4,7 @@
   4. Restart **DfMon**.
   5. Observe the newly appeared `My Custom Tab Name` tab on the Orchestration/Entity Details page:
   
-  <img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/custom-liquid-tab.png" width="390">
+     <img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/custom-liquid-tab.png" width="390">
   
    Sample Liquid Template:
    ```
