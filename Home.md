@@ -70,7 +70,13 @@ Functionality provided in all modes is roughly the same.
 
    Here is [how to generate and use these Function Graphs](How-to-generate-and-use-Function-Graphs).
 
-### 2.5. Restart, Purge, Rewind, Terminate, Raise Events, Set Custom Status
+### 2.5. ... Or visualize it with your custom [Liquid Templates](https://shopify.github.io/liquid/)
+
+<img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/custom-liquid-tab.png" width="390px"/>
+
+   Here is [how to create custom instance status tabs with Liquid Templates](How-to-create-custom-Orchestration%5CEntity-status-tabs-with-Liquid-Templates).
+
+### 2.6. Restart, Purge, Rewind, Terminate, Raise Events, Set Custom Status
 
 <img src="https://raw.githubusercontent.com/microsoft/DurableFunctionsMonitor/main/readme/screenshots/orchestration-raise-event2.png" width="700px"/>
 
