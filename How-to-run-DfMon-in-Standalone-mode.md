@@ -5,7 +5,7 @@ Client-side HTML statics are self-hosted, so no need to host them anywhere separ
 
 [![Deploy to Azure](https://aka.ms/deploytoazurebutton)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2Fmicrosoft%2FDurableFunctionsMonitor%2Fmain%2Fdurablefunctionsmonitor.dotnetbackend%2Farm-template.json) 
 
-This button will deploy a new DfMon instance into your Azure Subscription from [this (latest) NuGet package](https://www.nuget.org/packages/DurableFunctionsMonitor.DotNetBackend/). You will need to have an AAD app created and specify its Client Id as template parameters. 
+This button will deploy a new DfMon instance into your Azure Subscription from [this (latest) NuGet package](https://www.nuget.org/packages/DurableFunctionsMonitor.DotNetBackend/). You will need to have an AAD app created and specify its Client Id as one of the template parameters. 
 
 See instructions on [how to configure authN/authZ here](How-to-configure-authentication).
 
