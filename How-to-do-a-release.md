@@ -6,7 +6,7 @@
 
 2. In [durablefunctionsmonitor.react](https://github.com/microsoft/DurableFunctionsMonitor/tree/main/durablefunctionsmonitor.react) folder run `npm run build-and-copy`, to make sure that all the latest UI artifacts are committed into the repo.
 
-3. Add a meaningful change log entry to [durablefunctionsmonitor-vscodeext/CHANGELOG.md](https://github.com/microsoft/DurableFunctionsMonitor/blob/main/durablefunctionsmonitor-vscodeext/CHANGELOG.md). We need to do it at this early stage because this file needs to be packaged into the VSIX-file.
+3. Add a meaningful changelog entry to [durablefunctionsmonitor-vscodeext/CHANGELOG.md](https://github.com/microsoft/DurableFunctionsMonitor/blob/main/durablefunctionsmonitor-vscodeext/CHANGELOG.md). We need to do it at this early stage because this file needs to be packaged into the VSIX-file.
 
 3. Commit the above changes with a meaningful comment, e.g. `version X.Y`.
 
