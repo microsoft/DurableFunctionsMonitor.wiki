@@ -16,24 +16,26 @@
 
 6. Push the newly produced NuGet package to nuget.org. Normally we do that with a separate release pipeline.
 
-7. Bump up the referenced **durablefunctionsmonitor.dotnetbackend** package version in [custom-backends/netcore31/Dfm.NetCore31.csproj](https://github.com/microsoft/DurableFunctionsMonitor/blob/main/custom-backends/netcore31/Dfm.NetCore31.csproj), [custom-backends/mssql/Dfm.MsSql.csproj](https://github.com/microsoft/DurableFunctionsMonitor/blob/main/custom-backends/mssql/Dfm.MsSql.csproj) and [custom-backends/netherite/Dfm.Netherite.csproj](https://github.com/microsoft/DurableFunctionsMonitor/blob/main/custom-backends/netherite/Dfm.Netherite.csproj). 
+7. Update the NuGet package readme. This needs to be done manually for each newly pushed version via nuget.org portal, because there is (was) no way to pack that readme file/link to it directly into the NUPKG file. The [readme markdown file itself is here](https://github.com/microsoft/DurableFunctionsMonitor/blob/main/durablefunctionsmonitor.dotnetbackend/NUGET_README.md), just need to specify a raw link to it on nuget.org's package management page.
+
+8. Bump up the referenced **durablefunctionsmonitor.dotnetbackend** package version in [custom-backends/netcore31/Dfm.NetCore31.csproj](https://github.com/microsoft/DurableFunctionsMonitor/blob/main/custom-backends/netcore31/Dfm.NetCore31.csproj), [custom-backends/mssql/Dfm.MsSql.csproj](https://github.com/microsoft/DurableFunctionsMonitor/blob/main/custom-backends/mssql/Dfm.MsSql.csproj) and [custom-backends/netherite/Dfm.Netherite.csproj](https://github.com/microsoft/DurableFunctionsMonitor/blob/main/custom-backends/netherite/Dfm.Netherite.csproj). 
       
       When committing this change, also give it a meaningful comment, e.g. `version X.Y`.
 
       We're doing this *after* pushing the package to nuget.org specifically to ensure that nobody tries to run these custom backends while the package is not there yet.
 
-8. Wait until the build succeeds again.
+9. Wait until the build succeeds again.
 
-9. Push the newly produced VSIX-file to [VsCode Marketplace](https://marketplace.visualstudio.com/vscode). Make sure you use *the most recent* (from step 8) build for that.
+10. Push the newly produced VSIX-file to [VsCode Marketplace](https://marketplace.visualstudio.com/vscode). Make sure you use *the most recent* (from step 8) build for that.
 
-10. Install the fresh version of VsCode extension from marketplace into your VsCode instance and make sure everything works. Preferably check that you can still connect to a 'classic' TaskHub (handled by the default Storage Durability Provider) and to a SQL-backed TaskHub (handled by a SQL Durability Provider).
+11. Install the fresh version of VsCode extension from marketplace into your VsCode instance and make sure everything works. Preferably check that you can still connect to a 'classic' TaskHub (handled by the default Storage Durability Provider) and to a SQL-backed TaskHub (handled by a SQL Durability Provider).
 
-11. Push the newly produced Docker image to hub.docker.com. Make sure you use **the correct image tag** that matches the new version, e.g. `X.Y`. Normally we do that with a separate release pipeline.
+12. Push the newly produced Docker image to hub.docker.com. Make sure you use **the correct image tag** that matches the new version, e.g. `X.Y`. Normally we do that with a separate release pipeline.
 
-12. Bump up the durablefunctionsmonitor's image tag in [durablefunctionsmonitor.dotnetbackend/dfm-aks-deployment.yaml](https://github.com/microsoft/DurableFunctionsMonitor/blob/main/durablefunctionsmonitor.dotnetbackend/dfm-aks-deployment.yaml).
+13. Bump up the durablefunctionsmonitor's image tag in [durablefunctionsmonitor.dotnetbackend/dfm-aks-deployment.yaml](https://github.com/microsoft/DurableFunctionsMonitor/blob/main/durablefunctionsmonitor.dotnetbackend/dfm-aks-deployment.yaml).
 
-13. Create a new [GitHub Release](https://github.com/microsoft/DurableFunctionsMonitor/releases). Specify the meaningful source code tag, that matches the version, e.g. `vX.Y`. Copy the markdown from one of previous releases, describe the new features/bugfixes in the changelog part and change version numbers in all the links.
+14. Create a new [GitHub Release](https://github.com/microsoft/DurableFunctionsMonitor/releases). Specify the meaningful source code tag, that matches the version, e.g. `vX.Y`. Copy the markdown from one of previous releases, describe the new features/bugfixes in the changelog part and change version numbers in all the links.
 
-14. Update all the READMEs and the Wiki, when necessary.
+15. Update all the READMEs and the Wiki, when necessary.
 
-14. Spread the news on social media. 
+16. Spread the news on social media. 
