@@ -26,7 +26,7 @@
 
 9. Wait until the build succeeds again.
 
-10. Push the newly produced VSIX-file to [VsCode Marketplace](https://marketplace.visualstudio.com/vscode). Make sure you use *the most recent* (from step 8) build for that.
+10. Push the newly produced VSIX-file to [VsCode Marketplace](https://marketplace.visualstudio.com/vscode). Make sure you use *the most recent* (from step 9) build for that.
 
 11. Install the fresh version of VsCode extension from marketplace into your VsCode instance and make sure everything works. Preferably check that you can still connect to a 'classic' TaskHub (handled by the default Storage Durability Provider) and to a SQL-backed TaskHub (handled by a SQL Durability Provider).
 
