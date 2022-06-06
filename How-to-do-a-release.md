@@ -16,7 +16,9 @@
 
 6. Push the newly produced NuGet package to nuget.org. Normally we do that with a separate release pipeline.
 
-7. Bump up the referenced **durablefunctionsmonitor.dotnetbackend** package version in [custom-backends/netcore31/Dfm.NetCore31.csproj](https://github.com/microsoft/DurableFunctionsMonitor/blob/main/custom-backends/netcore31/Dfm.NetCore31.csproj), [custom-backends/mssql/Dfm.MsSql.csproj](https://github.com/microsoft/DurableFunctionsMonitor/blob/main/custom-backends/mssql/Dfm.MsSql.csproj) and [custom-backends/netherite/Dfm.Netherite.csproj](https://github.com/microsoft/DurableFunctionsMonitor/blob/main/custom-backends/netherite/Dfm.Netherite.csproj). When committing this change, also give it a meaningful comment, e.g. `version X.Y`.
+7. Bump up the referenced **durablefunctionsmonitor.dotnetbackend** package version in [custom-backends/netcore31/Dfm.NetCore31.csproj](https://github.com/microsoft/DurableFunctionsMonitor/blob/main/custom-backends/netcore31/Dfm.NetCore31.csproj), [custom-backends/mssql/Dfm.MsSql.csproj](https://github.com/microsoft/DurableFunctionsMonitor/blob/main/custom-backends/mssql/Dfm.MsSql.csproj) and [custom-backends/netherite/Dfm.Netherite.csproj](https://github.com/microsoft/DurableFunctionsMonitor/blob/main/custom-backends/netherite/Dfm.Netherite.csproj). 
+      
+      When committing this change, also give it a meaningful comment, e.g. `version X.Y`.
 
       We're doing this *after* pushing the package to nuget.org specifically to ensure that nobody tries to run these custom backends while the package is not there yet.
 
