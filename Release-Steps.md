@@ -18,15 +18,15 @@
 
 7. Update the NuGet package readme. This needs to be done manually for each newly pushed version via nuget.org portal, because there is (was) no way to pack that readme file/link to it directly into the NUPKG file. The [readme markdown file itself is here](https://github.com/microsoft/DurableFunctionsMonitor/blob/main/durablefunctionsmonitor.dotnetbackend/NUGET_README.md), just need to specify a raw link to it on nuget.org's package management page.
 
-8. Bump up the referenced **durablefunctionsmonitor.dotnetbackend** package version in [custom-backends/netcore31/Dfm.NetCore31.csproj](https://github.com/microsoft/DurableFunctionsMonitor/blob/main/custom-backends/netcore31/Dfm.NetCore31.csproj), [custom-backends/mssql/Dfm.MsSql.csproj](https://github.com/microsoft/DurableFunctionsMonitor/blob/main/custom-backends/mssql/Dfm.MsSql.csproj) and [custom-backends/netherite/Dfm.Netherite.csproj](https://github.com/microsoft/DurableFunctionsMonitor/blob/main/custom-backends/netherite/Dfm.Netherite.csproj). 
+8. After the package is published to NuGet.org, bump up the referenced **durablefunctionsmonitor.dotnetbackend** package version in [custom-backends/netcore31/Dfm.NetCore31.csproj](https://github.com/microsoft/DurableFunctionsMonitor/blob/main/custom-backends/netcore31/Dfm.NetCore31.csproj), [custom-backends/mssql/Dfm.MsSql.csproj](https://github.com/microsoft/DurableFunctionsMonitor/blob/main/custom-backends/mssql/Dfm.MsSql.csproj) and [custom-backends/netherite/Dfm.Netherite.csproj](https://github.com/microsoft/DurableFunctionsMonitor/blob/main/custom-backends/netherite/Dfm.Netherite.csproj). 
       
       When committing this change, also give it a meaningful comment, e.g. `version X.Y`.
 
-      We're doing this *after* pushing the package to nuget.org specifically to ensure that nobody tries to run these custom backends while the package is not there yet.
+      We're doing this *after* pushing the package to NuGet.org specifically to ensure that nobody tries to run these custom backends while the package is not there yet.
 
 9. Wait until the build succeeds again.
 
-10. Push the newly produced VSIX-file to [VsCode Marketplace](https://marketplace.visualstudio.com/vscode). Make sure you use *the most recent* (from step 9) build for that.
+10. Push the newly produced VSIX-file (found in the artifacts) to [VsCode Marketplace](https://marketplace.visualstudio.com/vscode). Make sure you use *the most recent* (from step 9) build for that.
 
 11. Install the fresh version of VsCode extension from marketplace into your VsCode instance and make sure everything works. Preferably check that you can still connect to a 'classic' TaskHub (handled by the default Storage Durability Provider) and to a SQL-backed TaskHub (handled by a SQL Durability Provider).
 
