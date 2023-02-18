@@ -1,6 +1,12 @@
 **Durable Functions Monitor** is itself an [Azure Function](https://docs.microsoft.com/en-us/azure/azure-functions/functions-overview), so you can run it in same ways as a typical Azure Function can be run.
 Client-side HTML statics are self-hosted, so no need to host them anywhere separately.
 
+NOTE: the below instructions are relevant to a Durable Function that uses default Storage Provider.
+
+For monitoring [Durable Task SQL Provider](https://microsoft.github.io/durabletask-mssql/#/) use [DfMon for Durable Task SQL Provider](https://github.com/microsoft/DurableFunctionsMonitor/tree/main/custom-backends/mssql#durable-functions-monitor-for-mssql-storage-provider)
+
+For monitoring [Netherite](https://microsoft.github.io/durabletask-netherite/#/) use [DfMon for Netherite](https://github.com/microsoft/DurableFunctionsMonitor/tree/main/custom-backends/netherite#durable-functions-monitor-for-netherite-storage-provider).
+
 ## 1. Deploy to Azure
 
 [![Deploy to Azure](https://aka.ms/deploytoazurebutton)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2Fmicrosoft%2FDurableFunctionsMonitor%2Fmain%2Fdurablefunctionsmonitor.dotnetbackend%2Farm-template.json) 
