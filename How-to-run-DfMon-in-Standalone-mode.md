@@ -13,7 +13,7 @@ For monitoring [Netherite](https://microsoft.github.io/durabletask-netherite/#/)
 
 This button will deploy a new DfMon instance into your Azure Subscription from [this (latest) NuGet package](https://www.nuget.org/packages/DurableFunctionsMonitor.DotNetBackend/). You will need to have an AAD app created and specify its Client Id as one of the template parameters. 
 
-See instructions on [how to configure authN/authZ here](How-to-configure-authentication).
+See instructions on [how to configure authentication/authorization here](How-to-configure-authentication).
 
 NOTE: the instance will be deployed to the selected Resource Group's location. The default **Region** parameter in Azure Portal's *Deploy from a custom template* wizard has no effect here. It only defines where the deployment metadata will be stored, so feel free to leave it to default.
 
