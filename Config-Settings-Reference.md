@@ -14,7 +14,7 @@ The following optional config settings are supported. Depending on the way you r
 
 * **DFM_MODE** - the endpoint's functional mode. Only one value for this setting is currently supported: `ReadOnly` - this disables all modification operations (related methods will return 403), thus turning the endpoint into a monitoring-only state.
 
-* **DFM_NONCE** - the only reasonable value for this setting is `i_sure_know_what_i_am_doing`. This disables any kind of user authentication. Please, be sure what you are doing.
+* **DFM_NONCE** - the only reasonable value for this setting is `i_sure_know_what_i_am_doing`. This disables any kind of user authentication. Make sure you know what you are doing.
 
 * **DFM_CLIENT_CONFIG** - a JSON, that is being passed to the client UI to adjust its behaviour. So far the only option is supported: `{'theme':'dark'}` turns the UI into dark color mode.
 
