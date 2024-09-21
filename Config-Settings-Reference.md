@@ -6,7 +6,7 @@ The following optional config settings are supported. Depending on the way you r
    WARNING: when this setting is not set, *all* Task Hubs from all configured Storage Accounts are accessible.
 * **DFM_ALLOWED_USER_NAMES** - comma-separated list of users, that are allowed to access the endpoint. You typically put emails into there. 
    
-   WARNING: if this setting is not set, *all* authenticated users are allowed. Alternatively you can whitelist allowed users in your AAD app's configuration.
+   WARNING: if this setting is not set, *all* authenticated users are allowed. Alternatively you can configure the list of allowed users in your AAD app's configuration.
 
 * **DFM_ALLOWED_APP_ROLES** - comma-separated list of allowed [AAD App Roles](https://docs.microsoft.com/en-us/azure/active-directory/develop/howto-add-app-roles-in-azure-ad-apps). Once set, only users that's been assigned one of these roles will be allowed to access the endpoint. You typically assign App Roles to users/groups via AAD Enterprise Applications->[your AAD app]->Users and Groups tab in your Azure Portal. Then user's role should appear in the `roles` claim in their access token. When both **DFM_ALLOWED_USER_NAMES** and **DFM_ALLOWED_APP_ROLES** are specified, then both take effect.
 
