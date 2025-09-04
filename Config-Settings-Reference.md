@@ -18,7 +18,7 @@ The following optional config settings are supported. Depending on the way you r
 
 * **DFM_CLIENT_CONFIG** - a JSON, that is being passed to the client UI to adjust its behaviour. So far the only option is supported: `{'theme':'dark'}` turns the UI into dark color mode.
 
-* **DFM_ALTERNATIVE_CONNECTION_STRING_my_other_conn_string** - alternative Storage connection string to monitor Task Hubs from. There can be multiple of these, all prefixed with `DFM_ALTERNATIVE_CONNECTION_STRING_`. Once configured, Task Hubs from these accounts become available under URLs like `https://my-dfm-endpoint/my_other_conn_string-my_hub_name`.
+* **DFM_ALTERNATIVE_CONNECTION_STRING_my_other_conn_string** - alternative Storage connection string to monitor Task Hubs from. There can be multiple of these, all prefixed with `DFM_ALTERNATIVE_CONNECTION_STRING_`. Once configured, Task Hubs from these accounts become available under URLs like `https://my-dfm-endpoint/my_other_conn_string-my_hub_name`. IMPORTANT: this setting is only supported by the [InProc version](https://github.com/microsoft/DurableFunctionsMonitor/tree/main/durablefunctionsmonitor.dotnetbackend).
 
 * **DFM_USERNAME_CLAIM_NAME** - name of the claim to be used for identifying the user (when matching against **DFM_ALLOWED_USER_NAMES**). By default, `preferred_username` claim is used for that, but this setting allows to specify some other custom claim.
 
